@@ -60,6 +60,7 @@ Feel free to contribute to this list!
 
 ## Templates
 * [New VL Project](https://github.com/threeeeight/newproject-vl) - A template for VL projects, set up for more complex and scalable projects with multiple collaborators.
+* [VL.NewLibrary.HDE](https://github.com/vvvv/VL.NewLibrary.HDE) - An editor extension to create a new library NuGet
 * [VL.NewLibrary.Template](https://github.com/vvvv/VL.NewLibrary.Template) - A template for a new VL library
 
 ## Tools
@@ -309,15 +310,24 @@ Feel free to contribute to this list!
 ### Development & Interop
 
 #### Interop
+* [VL.IO.Pipes](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.IO.Pipes) - Exchange data with other processes via named pipes
 * [VL.PythonNET](https://forum.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596) - Python interpreter for vvvv and base for many AI tools and workflows
 * [VL.SharedMemory](https://github.com/cnisidis/VL.SharedMemory) - Exchange data with other processes via shared memory
 
 #### Editor Extensions
 * [VL.Bookmarks](https://github.com/sebescudie/VL.Bookmarks) - A bookmark system for vvvv
 * [VL.DebugInfo.HDE](https://github.com/sebescudie/VL.DebugInfo.HDE) - An editor extension that displays relevant debug information
+* [VL.MediaControls.HDE](https://github.com/sebescudie/VL.MediaControls.HDE) - Control your media player applications from the vvvv editor
+* [VL.Pipette.HDE](https://github.com/vvvv/VL.Pipette.HDE) - A desktop color picker for vvvv
+* [VL.Preview.HDE](https://github.com/vvvv/VL.Preview.HDE) - Inspect nodes of different patches at the same time
+* [VL.SpoutMonitor.HDE](https://github.com/vvvv/VL.SpoutMonitor.HDE) - A Spout monitor for vvvv
 
 #### Project Utilities
 * [VL.Benchmarks](https://github.com/tebjan/VL.Benchmarks) - A performance testing suite for vvvv
+* [VL.CoreLib.Addons](https://github.com/antokhio/VL.CoreLib.Addons) - Common patterns for library developers to bridge VL's patching APIs and C# code
+* [VL.Installer.Inno](https://github.com/vvvv/VL.InnoSetup) - Create an installer with Inno Setup when exporting an app
+* [VL.IO.DotEnvFile](https://github.com/antokhio/VL.IO.DotEnvFile) - Load configuration from .env files
+* [VL.Redux](https://github.com/antokhio/VL.Redux) - Experimental MVU-style state management with typed state slices, actions and reactive subscriptions
 
 ### AI & Machine Learning
 
@@ -340,9 +350,14 @@ Feel free to contribute to this list!
 * [VL.NodeGen](https://github.com/domjancik/VL.NodeGen) - Generate nodes for your project with AI
 
 ### System
+* [VL.AdvancedGlassWindow](https://github.com/murxylink/VL.AdvancedGlassWindow) - Transparent Stride and Skia windows with mouse click-through
 * [VL.CredentialManager](https://github.com/bj-rn/VL.CredentialManager) - Manage credentials in VL using Windows Credential Manager
 * [VL.GlassWindow](https://github.com/torinos-yt/VL.GlassWindow) - Makes the background of the rendering windows transparent
 * [VL.HardwareMonitor](https://github.com/vvvv/VL.HardwareMonitor) - Nodes to retrieve various metrics from your computer hardware
+* [VL.IO.DriveInfo](https://github.com/sebescudie/VL.IO.DriveInfo) - Get information about disk drives
+* [VL.Prometheus](https://github.com/sebescudie/VL.Prometheus) - Instrument your patches with Prometheus metrics
+* [VL.RoboSharp](https://github.com/sebescudie/VL.RoboSharp) - Use robocopy in your patches
+* [VL.SystemInfo](https://github.com/schnellebuntebilder/VL.SystemInfo) - Check and log memory consumption, GC and process information
 * [VL.WinFormsUtils](https://github.com/domjancik/VL.WinFormsUtils) - Nodes to expose useful functions of the Windows Forms API 
 
 ### Misc
