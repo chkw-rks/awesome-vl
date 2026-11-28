@@ -149,15 +149,15 @@ Feel free to contribute to this list!
 * [VL.Orpheus](https://github.com/cnisidis/VL.Orpheus) - Collection of tools for music theory and music concepts
 
 ### Computer Vision
-* [VL.DlibDotNet](https://github.com/m-box-de/VL.DlibDotNet) - Some parts of DlibDotNet library ported to VL
+* [VL.DlibDotNet](https://github.com/m-box-de/VL.DlibDotNet) - Face detection and tracking, based on DlibDotNet
 * [VL.MediaPipe](https://github.com/vvvv/VL.MediaPipe) - Camera tracking, image segmentation and object detection from a video stream
 * [VL.OpenCV](https://github.com/vvvv/VL.OpenCV) - A VL wrapper for OpenCVSharp
 
 ### Tracking & Motion Capture
 * [VL.Augmenta](https://github.com/vvvv/VL.Augmenta) - Support for Augmenta tracking technology
-* [VL.BlueIOT](https://github.com/vvvv/VL.BlueIOT) - Support for the BlueIOT open API
-* [VL.Espace](https://github.com/mhusinsky/VL.Espace) - A VL toolkit for spatial applications 
-* [VL.IO.SPNet](https://github.com/vvvv/VL.IO.SPNet) - Receive data via the SPNet protocol
+* [VL.BlueIOT](https://github.com/vvvv/VL.BlueIOT) - Real-time indoor positioning with BlueIOT tags via their open API
+* [VL.Espace](https://github.com/mhusinsky/VL.Espace) - Stream depth camera images and skeleton data between machines
+* [VL.IO.SPNet](https://github.com/vvvv/VL.IO.SPNet) - Receive tracking data from Stage Precision via the SPNet protocol
 
 ### Projection Mapping
 * [VL.BadMapper](https://github.com/vvvv/VL.BadMapper) - Collection of tools for convenient manual blending (softedge) and warping (homography, bezier)
@@ -265,7 +265,7 @@ Feel free to contribute to this list!
 
 #### Interop
 * [VL.PythonNET](https://forum.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596) - Python interpreter for vvvv and base for many AI tools and workflows
-* [VL.SharedMemory](https://github.com/cnisidis/VL.SharedMemory) - Shared memory implementation to exchange data
+* [VL.SharedMemory](https://github.com/cnisidis/VL.SharedMemory) - Exchange data with other processes via shared memory
 
 #### Editor Extensions
 * [VL.Bookmarks](https://github.com/sebescudie/VL.Bookmarks) - A bookmark system for vvvv
