@@ -164,6 +164,9 @@ Feel free to contribute to this list!
 * [VL.ScalableDisplay](https://www.nuget.org/packages/VL.ScalableDisplay) - Support for the auto projector-alignment technology by Scalable Display Solutions (not open-source)
 * [VL.Domemaster](https://forum.vvvv.org/t/vl-domemaster/20660) - Example to render a scene in the Domemaster format (forum post)
 
+### Maps & GIS
+* [VL.Here](https://github.com/sebescudie/VL.Here) - A set of nodes to perform geocoding stuff in the VL programming language
+
 ### IO
 
 #### Protocols
@@ -292,7 +295,6 @@ Feel free to contribute to this list!
 * [VL.WinFormsUtils](https://github.com/domjancik/VL.WinFormsUtils) - Nodes to expose useful functions of the Windows Forms API 
 
 ### Misc
-* [VL.Here](https://github.com/sebescudie/VL.Here) - A set of nodes to perform geocoding stuff in the VL programming language
 * [VL.QRCode](https://github.com/vvvv/VL.QRCode) - QRCode encoder and decoder
 * [VL.StringExtensions](https://github.com/sebescudie/VL.StringExtensions) - Nodes for extended methods when working with strings
 
