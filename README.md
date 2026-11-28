@@ -62,12 +62,16 @@ Feel free to contribute to this list!
 * [New VL Project](https://github.com/threeeeight/newproject-vl) - A template for VL projects, set up for more complex and scalable projects with multiple collaborators.
 * [VL.NewLibrary.HDE](https://github.com/vvvv/VL.NewLibrary.HDE) - An editor extension to create a new library NuGet
 * [VL.NewLibrary.Template](https://github.com/vvvv/VL.NewLibrary.Template) - A template for a new VL library
+* [VL.DeepSpace](https://github.com/vvvv/VL.DeepSpace) - Starter kit for developing applications for the Ars Electronica Deep Space
 
 ## Tools
 * [GammaLauncher](https://github.com/sebescudie/GammaLauncher) - A simple launcher for vvvv gamma.
 * [Material Editors](https://forum.vvvv.org/t/open-source-material-editor-material-creation-resource-list/19185) - Forum thread about open-source material editors.
 * [MergeVLDocs](https://github.com/vvvv/MergeVLDocs) - A first step towards an easy-to-use visual merge tool
+* [SDSL Docs](https://tebjan.github.io/SDSL-docs) - A quick guide to SDSL, the shading language of Stride
 * [Stride Shader Explorer](https://github.com/tebjan/Stride.ShaderExplorer) - A tool showing the built-in shaders of the Stride game engine and their inheritance hierarchy.
+* [VL Patch Viewer](https://github.com/quantumxiaol/vl-patch-viewer) - VS Code extension that shows .vl patches as interactive node graphs
+* [VlDocInfo](https://github.com/sebescudie/VlDocInfo) - See information about VL documents from the Windows Explorer without opening them
 
 ## Libraries
 
