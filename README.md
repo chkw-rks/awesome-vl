@@ -152,6 +152,7 @@ Feel free to contribute to this list!
 * [VL.DlibDotNet](https://github.com/m-box-de/VL.DlibDotNet) - Face detection and tracking, based on DlibDotNet
 * [VL.MediaPipe](https://github.com/vvvv/VL.MediaPipe) - Camera tracking, image segmentation and object detection from a video stream
 * [VL.OpenCV](https://github.com/vvvv/VL.OpenCV) - A VL wrapper for OpenCVSharp
+* [VL.YoloDotNet](https://github.com/dani217s/VL.YoloDotNet) - Object detection, segmentation and pose estimation with YOLO models
 
 ### Tracking & Motion Capture
 * [VL.Augmenta](https://github.com/vvvv/VL.Augmenta) - Support for Augmenta tracking technology
@@ -276,15 +277,23 @@ Feel free to contribute to this list!
 
 ### AI & Machine Learning
 
-#### Generative AI & LLMs
+#### Models & Services
+* [VL.Nodetool](https://www.nuget.org/packages/VL.Nodetool) - Run Nodetool AI workflows from VL, with streaming text and image outputs
 * [VL.Ollama](https://github.com/schnellebuntebilder/VL.Ollama) - VL Wrapper for OllamaSharp
+* [VL.Onnx](https://github.com/torinos-yt/VL.Onnx) - Run ONNX models on the GPU with CUDA and TensorRT
 * [VL.OpenAI](https://github.com/schnellebuntebilder/VL.OpenAI) - Nodes for the OpenAI API
+* [VL.OpenAISimple](https://github.com/domjancik/VL.OpenAISimple) - Access the OpenAI APIs, based on the Betalgo OpenAI library
 
 #### Classic & Interactive ML
 * [VL.2D.DollarQ](https://github.com/vvvv/VL.2D.DollarQ) - Gesture recognition library
 * [VL.Accord](https://github.com/cnisidis/VL.Accord) - Port of the Accord.NET machine learning framework
 * [VL.DBSCAN](https://github.com/sebescudie/VL.DBSCAN) - A simple implementation of the DBSCAN .NET library
 * [VL.Wekinator](https://github.com/sebescudie/VL.Wekinator) - A library to communicate with Wekinator via OSC
+
+#### AI-Assisted Patching
+* [vvvv-mcp](https://github.com/digitalwannabe/vvvv-mcp) - MCP server that lets AI agents read, explain and write patches, with VL.MCP.HDE for a live connection to vvvv
+* [vvvv-skills](https://github.com/tebjan/vvvv-skills) - Skills that teach AI agents the vvvv gamma ecosystem
+* [VL.NodeGen](https://github.com/domjancik/VL.NodeGen) - Generate nodes for your project with AI
 
 ### System
 * [VL.CredentialManager](https://github.com/bj-rn/VL.CredentialManager) - Manage credentials in VL using Windows Credential Manager
