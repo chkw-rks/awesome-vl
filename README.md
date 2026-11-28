@@ -70,6 +70,7 @@ Feel free to contribute to this list!
 ### Rendering
 * [VL.CEF](https://github.com/vvvv/VL.CEF) - Set of nodes to render websites in Skia and Stride
 * [VL.Fuse](https://github.com/TheFuseLab/VL.Fuse) - An open-source library for visually programming on the GPU
+* [VL.Rive](https://github.com/vvvv/VL.Rive) - Rive runtime for playing interactive vector animations
 * [VL.Skia](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Skia) - The main 2D rendering engine
 * [VL.Skia3d](https://github.com/vvvv/VL.Skia3d) - A simple 3D addon for VL.Skia
 * [VL.Stride](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Stride) - The main 3D rendering and game engine
