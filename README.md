@@ -279,13 +279,13 @@ Feel free to contribute to this list!
 * [VL.Devices.Axis](https://github.com/vvvv/VL.Devices.Axis) - Support for network cameras by Axis
 * [VL.Devices.AzureKinect](https://github.com/vvvv/VL.Devices.AzureKinect) - A package for using Azure Kinect depth cameras by Microsoft
 * [VL.Devices.AzureKinect.Body](https://github.com/vvvv/VL.Devices.AzureKinect.Body) - A package for using Azure Kinect body tracking
-* [VL.Devices.AzureKinect.Femto](https://github.com/vvvv/VL.Devices.AzureKinect/blob/master/README-femto.md) - Orbbec Femto Bolt and Mega depth cameras via the Azure Kinect API
+* [VL.Devices.AzureKinect.Femto](https://github.com/vvvv/VL.Devices.AzureKinect/blob/master/README-femto.md) - Orbbec Femto Bolt and Mega depth cameras via the Azure Kinect API, including body tracking
 * [VL.Devices.DigiCamControl](https://github.com/vvvv/VL.Devices.DigiCamControl) - A package for remote controlling DSLR cameras
 * [VL.Devices.IDS](https://github.com/vvvv/VL.Devices.IDS) - Support for uEye and uEye+ industrial cameras by IDS Imaging
 * [VL.Devices.Kinect](https://github.com/vvvv/VL.Devices.Kinect) - A package for using Kinect and Kinect XBOX 360 by Microsoft
 * [VL.Devices.Kinect2](https://github.com/vvvv/VL.Devices.Kinect2) - A package for using Kinect2 depth cameras by Microsoft
 * [VL.Devices.NuiTrack](https://github.com/vvvv/VL.Devices.NuiTrack) - A package for using the Nuitrack depth camera API
-* [VL.Devices.Orbbec](https://github.com/vvvv/VL.Devices.Orbbec) - A package for using depth cameras by Orbbec, based on Orbbec SDK v2
+* [VL.Devices.Orbbec](https://github.com/vvvv/VL.Devices.Orbbec) - A package for using depth cameras by Orbbec (Femto, Gemini and others) via Orbbec SDK v2: color, depth, infrared, point cloud and IMU
 * [VL.Devices.RealSense](https://github.com/vvvv/VL.Devices.RealSense) - A package for using RealSense depth cameras by Intel
 * [VL.Devices.TheImagingSource](https://github.com/vvvv/VL.Devices.TheImagingSource) - Support for using industrial cameras by The Imaging Source
 * [VL.Devices.Ultraleap](https://github.com/vvvv/VL.Devices.Ultraleap) - A package for using Motion Controllers by Ultraleap
