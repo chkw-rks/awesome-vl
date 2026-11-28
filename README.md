@@ -181,14 +181,17 @@ Feel free to contribute to this list!
 * [VL.IO.TCP](https://github.com/vvvv/VL.IO.TCP) - Set of nodes to use TCP
 * [VL.IO.TUIO](https://github.com/vvvv/VL.IO.TUIO) - Provides support for the TUIO protocol
 * [VL.IO.WebSocket](https://github.com/vvvv/VL.IO.WebSocket) - Set of nodes to use websocket client and server
-* [VL.IO.Net.Email](https://github.com/ravazquez/VL.IO.Net.Email) - Nodes to do basic email tasks
 * [VL.PJLink](https://github.com/sebllll/VL.PJLink) - Nodes to connect and control projectors via the PJLink protocol
 * [VL.TUIO](https://github.com/InteractiveScapeGmbH/VL.TUIO) - Alternative TUIO library based on TUIO.Net
 * [VL.TUIO.HDE](https://github.com/vvvv/VL.TUIO.HDE) - TUIO simulator and monitor
 
-#### HTTP
+#### HTTP & Web Services
 * [VL.IO.HTTP.WebServer](https://github.com/vvvv/VL.IO.HTTP.WebServer) - Set of nodes to run a webserver
+* [VL.IO.Net.Email](https://github.com/ravazquez/VL.IO.Net.Email) - Nodes to do basic email tasks
+* [VL.OpenWeather](https://github.com/sebescudie/VL.OpenWeather) - Wrapper for some APIs from OpenWeather
+* [VL.Postman](https://github.com/sebescudie/VL.Postman) - Plugin to turn Postman collection exports into ready to use nodes
 * [VL.SimpleHTTP](https://github.com/sebescudie/VL.SimpleHTTP) - A super-simple set of nodes to perform basic HTTP queries
+* [VL.Telegram](https://github.com/sebescudie/VL.Telegram) - Wrapper of the Telegram.Bot lib
 * [VL.TorSharp](https://github.com/sebescudie/VL.TorSharp) - Allows to make HTTP requests via the TOR network
 
 #### File Formats
@@ -290,11 +293,8 @@ Feel free to contribute to this list!
 
 ### Misc
 * [VL.Here](https://github.com/sebescudie/VL.Here) - A set of nodes to perform geocoding stuff in the VL programming language
-* [VL.OpenWeather](https://github.com/sebescudie/VL.OpenWeather) - Wrapper for some APIs from OpenWeather
-* [VL.Postman](https://github.com/sebescudie/VL.Postman) - Plugin to turn Postman collection exports into ready to use nodes
 * [VL.QRCode](https://github.com/vvvv/VL.QRCode) - QRCode encoder and decoder
 * [VL.StringExtensions](https://github.com/sebescudie/VL.StringExtensions) - Nodes for extended methods when working with strings
-* [VL.Telegram](https://github.com/sebescudie/VL.Telegram) - Wrapper of the Telegram.Bot lib
 
 ## Other Resources
 
