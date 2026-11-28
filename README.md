@@ -112,7 +112,7 @@ Feel free to contribute to this list!
 * [VL.LoopTool](https://github.com/vjgegenlicht/VL.LoopTool) - A small toolset to create video loops and record them
 * [VL.ScreenRecorder](https://github.com/vvvv/VL.ScreenRecorder) - A simple screen recorder
 
-### Control
+### Animation & Control
 * [VL.AutomataUI](https://github.com/wirmachenbunt/AutomataUI.NET) - A finite statemachine editor for .NET
 * [VL.Interpolator](https://github.com/lasalillo/VL.Interpolator) - Powerful binary search set of nodes to interpolate any kind of type
 * [VL.Interpolator.Addons](https://github.com/lasalillo/VL.Interpolator.Addons) - Timeliner & addons around VL.Interpolator 
