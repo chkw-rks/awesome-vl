@@ -142,7 +142,7 @@ Feel free to contribute to this list!
 ### User Interfaces
 * [VL.Avalonia](https://github.com/bj-rn/VL.Avalonia) - Cross-platform .NET UI framework
 * [VL.Elementa](https://github.com/natan-sinigaglia/VL.Elementa) - Collection of widgets for easy UI prototyping
-* [VL.Flex](https://www.nuget.org/packages/VL.Flex) - VL implementation of the Yoga flexbox layouting system by Facebook
+* [VL.Flex](https://github.com/antokhio/VL.Flex) - VL implementation of the Yoga flexbox layouting system by Facebook
 * [VL.ImGui](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.ImGui) - A node set around ImGui to render user interfaces in Skia and Stride
 * [VL.ImGui.Extensions](https://github.com/lasalillo/VL.ImGui.Extensions) - Collection of ImGui widgets & editors
 
@@ -279,7 +279,7 @@ Feel free to contribute to this list!
 * [VL.Devices.Axis](https://github.com/vvvv/VL.Devices.Axis) - Support for network cameras by Axis
 * [VL.Devices.AzureKinect](https://github.com/vvvv/VL.Devices.AzureKinect) - A package for using Azure Kinect depth cameras by Microsoft
 * [VL.Devices.AzureKinect.Body](https://github.com/vvvv/VL.Devices.AzureKinect.Body) - A package for using Azure Kinect body tracking
-* [VL.Devices.AzureKinect.Femto](https://www.nuget.org/packages/VL.Devices.AzureKinect.Femto) - Orbbec Femto Bolt and Mega depth cameras via the Azure Kinect API
+* [VL.Devices.AzureKinect.Femto](https://github.com/vvvv/VL.Devices.AzureKinect/blob/master/README-femto.md) - Orbbec Femto Bolt and Mega depth cameras via the Azure Kinect API
 * [VL.Devices.DigiCamControl](https://github.com/vvvv/VL.Devices.DigiCamControl) - A package for remote controlling DSLR cameras
 * [VL.Devices.IDS](https://github.com/vvvv/VL.Devices.IDS) - Support for uEye and uEye+ industrial cameras by IDS Imaging
 * [VL.Devices.Kinect](https://github.com/vvvv/VL.Devices.Kinect) - A package for using Kinect and Kinect XBOX 360 by Microsoft
