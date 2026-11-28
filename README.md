@@ -15,7 +15,7 @@ Feel free to contribute to this list!
 ## Community
 * [The NODE Institute](https://thenodeinstitute.org/) - Institute for applied creative computation, hosting user meetups, workshops, webinars and online courses for creative coding and media arts.
 * [NODE Forum](https://nodeforum.org/) - A platform for sharing and investigating creative technologies, for artistic research and cultural and political media education.
-* [Stride](stride3d.net/) - The official website of Stride, the open-source game enginge that provides the backend for 3D rendering in vvvv.
+* [Stride](https://www.stride3d.net/) - The official website of Stride, the open-source game engine that provides the backend for 3D rendering in vvvv.
 * [thefuselab.io](https://www.thefuselab.io/) - The official website of FUSE, the open-source library for visually programming on the GPU.
 
 ### Sponsoring Pages
