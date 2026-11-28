@@ -9,6 +9,7 @@ Feel free to contribute to this list!
 * [Forum](https://forum.vvvv.org) - The official forum
 * [GitHub](https://github.com/vvvv) - The official GitHub page
 * [vvvvTV](https://www.youtube.com/@vvvvTv42) - The official YouTube channel
+* [Packs](https://vvvv.org/packs/) - The official package browser, listing all packs (libraries) for vvvv
 * [The Gray Book](https://thegraybook.vvvv.org) - The official documentation
 * [The Gray Book Repository](https://github.com/vvvv/The-Gray-Book) - The repository for the official documentation
 * [VL-Language](https://github.com/vvvv/VL-Language) - The official repo for the design of the VL programming language
