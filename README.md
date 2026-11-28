@@ -68,41 +68,38 @@ Feel free to contribute to this list!
 * [VL.Addons](https://github.com/bj-rn/VL.Addons) - A place to gather contributions by the vvvv community, including a great amount of extended texture generators and filters
 
 ### Rendering
-* [VL.CEF](https://github.com/vvvv/VL.CEF) - Set of nodes to render websites in Skia and Stride
-* [VL.Fuse](https://github.com/TheFuseLab/VL.Fuse) - An open-source library for visually programming on the GPU
-* [VL.Nvidia.PathTracing](https://www.nuget.org/packages/VL.Nvidia.PathTracing) - Real-time path tracing for Stride via DX12, with NRD denoising, ReSTIR sampling and DLSS
-* [VL.Polynesia](https://www.nuget.org/packages/VL.Polynesia) - Polynesia rendering and Tide particle simulation nodes
-* [VL.Rive](https://github.com/vvvv/VL.Rive) - Rive runtime for playing interactive vector animations
 * [VL.Skia](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Skia) - The main 2D rendering engine
-* [VL.Skia3d](https://github.com/vvvv/VL.Skia3d) - A simple 3D addon for VL.Skia
 * [VL.Stride](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Stride) - The main 3D rendering and game engine
+* [VL.CEF](https://github.com/vvvv/VL.CEF) - Chromium web engine, renders websites into Skia and Stride
+* [VL.Rive](https://github.com/vvvv/VL.Rive) - Rive runtime and renderer for interactive vector animations
+* [VL.Polynesia](https://www.nuget.org/packages/VL.Polynesia) - Real-time rendering engine with path tracing, physics and particle simulation
+
+#### Skia
+* [VL.RichTextKit](https://github.com/sebllll/VL.RichTextKit) - Rich text layout and rendering
+* [VL.Skia3d](https://github.com/vvvv/VL.Skia3d) - Simple 3D rendering in Skia
+
+#### Stride
+* [VL.3D.Curve](https://github.com/torinos-yt/VL.3D.Curve) - Render 3D curves
+* [VL.BMFont](https://github.com/kopffarben/VL.BMFont) - Bitmap font text rendering using the BMFont format
+* [VL.Boids-GPU](https://github.com/torinos-yt/VL.Boids-GPU) - GPU boids simulation
+* [VL.Dope](https://github.com/digitalwannabe/VL.Dope) - Deform objects by points and edges
+* [VL.Fresnel](https://github.com/artrevinho/VL.Fresnel) - Fresnel shader
+* [VL.Nvidia.PathTracing](https://www.nuget.org/packages/VL.Nvidia.PathTracing) - Real-time path tracing via DX12, with NRD denoising, ReSTIR sampling and DLSS
+* [VL.Radiosity](https://github.com/michael-burk/VL.Radiosity) - 2D radiosity shader
+* [VL.ShadowCatcher](https://github.com/torinos-yt/VL.ShadowCatcher) - Material that renders only the shadows cast onto it
+* [VL.Stride.BezierPatch](https://github.com/antokhio/VL.Stride.BezierPatch) - Create bezier surfaces
+* [VL.Stride.Text3d](https://github.com/bj-rn/VL.Stride.Text3d) - Render extruded 3D text
 * [VL.Stride.TextureFX](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Stride.TextureFX) - Texture sources, filters and mixers
 
-#### Shaders & Renderung Utils
-* [VL.2D.CurveFitting](https://github.com/mhusinsky/VL.2D.CurveFitting) - Nodes to create bezier lines from input points
-* [VL.2D.Voronoi](https://github.com/vvvv/VL.2D.Voronoi) - Nodes to generate voronoi diagrams
-* [VL.3D.Curve](https://github.com/torinos-yt/VL.3D.Curve) - A library to render 3d curves with VL.Stride
-* [VL.AetherPhysics](https://github.com/elektromeier/VL.AetherPhysics) - A library based on Aether Physics
-* [VL.Attractors](https://github.com/juanhurle/VL.Attractors) - Attractor library for VL.Fuse
-* [VL.Boids-GPU](https://github.com/torinos-yt/VL.Boids-GPU) - GPU Boids Simulation implemented in VL
-* [VL.Dope](https://github.com/digitalwannabe/VL.Dope) - Deform objects by points and edges
-* [VL.Flex](https://www.nuget.org/packages/VL.Flex) - VL implementation of the Yoga flexbox layouting system by Facebook
-* [VL.Fresnel](https://github.com/artrevinho/VL.Fresnel) - Fresnel Shader for VL.Stride
-* [VL.Fuse.DomainExtensions](https://github.com/torinos-yt/VL.Fuse.DomainExtensions) - *Description missing*
-* [VL.Fuse.Mixbox](https://github.com/TheFuseLab/VL.Fuse.Mixbox) - Fuse implementation of Mixbox library
-* [VL.PolyTools](https://github.com/TobyKLight/VL.PolyTools) - Tools for working with Polygons and Polypaths
-* [VL.Radiosity](https://github.com/michael-burk/VL.Radiosity) - 2D Radiosity Shader
-* [VL.ShadowCatcher](https://github.com/torinos-yt/VL.ShadowCatcher) - *Description missing*
-* [VL.Stride.BezierPatch](https://github.com/antokhio/VL.Stride.BezierPatch) - Set of nodes to create bezier surfaces
+#### Fuse
+* [VL.Fuse](https://github.com/TheFuseLab/VL.Fuse) - An open-source library for visually programming on the GPU
+* [VL.Attractors](https://github.com/juanhurle/VL.Attractors) - Strange attractors based on glChAoS.P
+* [VL.Fuse.DomainExtensions](https://github.com/torinos-yt/VL.Fuse.DomainExtensions) - Additional SDF domain operations and mesh SDF baking
+* [VL.Fuse.Mixbox](https://github.com/TheFuseLab/VL.Fuse.Mixbox) - Pigment-based color mixing with Mixbox
 
 #### Video
-* [VL.Video](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Video) - Set of nodes for video capture and playback
-* [VL.HapPlayer](https://www.nuget.org/packages/VL.HapPlayer) - HAP GPU Video Playback Plugin (*requires a license*)
- 
-#### Text
-* [VL.Stride.Text3d](https://github.com/bj-rn/VL.Stride.Text3d) - Nodes to render extruded 3D text 
-* [VL.RichTextKit](https://github.com/sebllll/VL.RichTextKit) - Wrapper for rich text rendering
-* [VL.BMFont](https://github.com/kopffarben/VL.BMFont) - *Description missing*
+* [VL.Video](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Video) - Video capture and playback
+* [VL.HapPlayer](https://www.nuget.org/packages/VL.HapPlayer) - HAP GPU video playback (*requires a license*)
 
 ### Control
 * [VL.AutomataUI](https://github.com/wirmachenbunt/AutomataUI.NET) - A finite statemachine editor for .NET
@@ -114,12 +111,17 @@ Feel free to contribute to this list!
 ### User Interfaces
 * [VL.Avalonia](https://github.com/bj-rn/VL.Avalonia) - Cross-platform .NET UI framework
 * [VL.Elementa](https://github.com/natan-sinigaglia/VL.Elementa) - Collection of widgets for easy UI prototyping
+* [VL.Flex](https://www.nuget.org/packages/VL.Flex) - VL implementation of the Yoga flexbox layouting system by Facebook
 * [VL.ImGui](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.ImGui) - A node set around ImGui to render user interfaces in Skia and Stride
 * [VL.ImGui.Extensions](https://github.com/lasalillo/VL.ImGui.Extensions) - Collection of ImGui widgets & editors
 
 ### Math & Algorithms
+* [VL.2D.CurveFitting](https://github.com/mhusinsky/VL.2D.CurveFitting) - Nodes to create bezier lines from input points
+* [VL.2D.Voronoi](https://github.com/vvvv/VL.2D.Voronoi) - Nodes to generate voronoi diagrams
+* [VL.AetherPhysics](https://github.com/elektromeier/VL.AetherPhysics) - A library based on Aether Physics
 * [VL.FastNoise](https://github.com/artrevinho/VL.FastNoise) - Noise Generator in VL
 * [VL.FastNoiseLite](https://github.com/bj-rn/VL.FastNoiseLite) - Noise generation library with a large selection of noise algorithms
+* [VL.PolyTools](https://github.com/TobyKLight/VL.PolyTools) - Tools for working with Polygons and Polypaths
 * [VL.SmallestCircle](https://github.com/schnellebuntebilder/VL.SmallestCircle) - Calculate the smallest enclosing circle for a set of 2D points
 * [VL.RogueSharp](https://github.com/TobyKLight/VL.RogueSharp) - A library for game development of roguelikes, including methods for pathfinding and field of view
 
