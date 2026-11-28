@@ -202,7 +202,7 @@ Feel free to contribute to this list!
 * [VL.Alembic](https://github.com/torinos-yt/VL.Alembic) - A plugin to read .abc Alembic files.
 * [VL.Assimp](https://github.com/texone/VL.Assimp) - An alternative 3d model loader for Stride
 * [VL.IO.PLY](https://github.com/vvvv/VL.IO.PLY) - Provides support to read .ply files in VL
-* [VL.PDF](https://github.com/eqbic/VL.PDF) - *Description missing*
+* [VL.PDF](https://github.com/eqbic/VL.PDF) - Render PDF pages with zoom and pan into Skia and Stride, based on PDFium
 * [VL.PDFReader](https://github.com/bj-rn/VL.PDFReader) - A simple PDF-Reader for VL
 * [VL.Rhino.3dm](https://github.com/wolfmoritzcramer/VL.Rhino.3dm) - A plugin to simplify the process of importing Rhinoceros 3D files
 * [VL.SRT](https://github.com/sebllll/VL.SRT) - Nodes to deal with subtitles
