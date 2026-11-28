@@ -98,6 +98,7 @@ Feel free to contribute to this list!
 * [VL.Boids-GPU](https://github.com/torinos-yt/VL.Boids-GPU) - GPU boids simulation
 * [VL.Dope](https://github.com/digitalwannabe/VL.Dope) - Deform objects by points and edges
 * [VL.Fresnel](https://github.com/artrevinho/VL.Fresnel) - Fresnel shader
+* [VL.GraphLayout](https://github.com/kopffarben/VL.GraphLayout) - Force-directed graph layout on the GPU
 * [VL.Nvidia.PathTracing](https://www.nuget.org/packages/VL.Nvidia.PathTracing) - Real-time path tracing via DX12, with NRD denoising, ReSTIR sampling and DLSS
 * [VL.Nvidia.Streamline](https://www.nuget.org/packages/VL.Nvidia.Streamline) - NVIDIA Streamline integration for DLSS, NIS and DeepDVC
 * [VL.OCIO](https://github.com/tebjan/VL.OCIO) - OpenColorIO color management with ACES 2.0, HDR grading and tonemapping
@@ -127,6 +128,7 @@ Feel free to contribute to this list!
 * [VL.Video.VirtualCamera](https://github.com/bj-rn/VL.Video.VirtualCamera) - Share Stride textures or Skia images as a Windows 11 virtual webcam
 
 #### Recording
+* [VL.IO.GifRecorder](https://github.com/vvvv/VL.IO.GifRecorder) - A simple GIF recorder
 * [VL.LoopTool](https://github.com/vjgegenlicht/VL.LoopTool) - A small toolset to create video loops and record them
 * [VL.ScreenRecorder](https://github.com/vvvv/VL.ScreenRecorder) - A simple screen recorder
 
@@ -150,9 +152,13 @@ Feel free to contribute to this list!
 * [VL.AetherPhysics](https://github.com/elektromeier/VL.AetherPhysics) - A library based on Aether Physics
 * [VL.FastNoise](https://github.com/artrevinho/VL.FastNoise) - Noise Generator in VL
 * [VL.FastNoiseLite](https://github.com/bj-rn/VL.FastNoiseLite) - Noise generation library with a large selection of noise algorithms
+* [VL.Nurbsy](https://github.com/antokhio/VL.Nurbsy) - NURBS and Bezier curves and surfaces, based on LNLib
 * [VL.PolyTools](https://github.com/TobyKLight/VL.PolyTools) - Tools for working with Polygons and Polypaths
-* [VL.SmallestCircle](https://github.com/schnellebuntebilder/VL.SmallestCircle) - Calculate the smallest enclosing circle for a set of 2D points
 * [VL.RogueSharp](https://github.com/TobyKLight/VL.RogueSharp) - A library for game development of roguelikes, including methods for pathfinding and field of view
+* [VL.SmallestCircle](https://github.com/schnellebuntebilder/VL.SmallestCircle) - Calculate the smallest enclosing circle for a set of 2D points
+* [VL.TetGen](https://github.com/digitalwannabe/VL.TetGen) - 3D tetrahedralization and surface Delaunay triangulation
+* [VL.Triangle](https://github.com/digitalwannabe/VL.Triangle) - 2D Delaunay triangulation, based on Triangle.NET
+* [VL.Unicolour](https://github.com/sunep/VL.Unicolour) - Color space conversion, mixing and comparison, based on Unicolour
 
 ### Audio
 * [VL.Audio](https://github.com/vvvv/VL.Audio) - Record, play, filter, synthesize and analyse sound
@@ -221,7 +227,9 @@ Feel free to contribute to this list!
 * [VL.IO.TCP](https://github.com/vvvv/VL.IO.TCP) - Set of nodes to use TCP
 * [VL.IO.TUIO](https://github.com/vvvv/VL.IO.TUIO) - Provides support for the TUIO protocol
 * [VL.IO.WebSocket](https://github.com/vvvv/VL.IO.WebSocket) - Set of nodes to use websocket client and server
+* [VL.Kafka](https://github.com/kopffarben/VL.Kafka) - Apache Kafka client
 * [VL.KNX](https://www.nuget.org/packages/VL.KNX) - Support for the KNX building automation protocol, based on the official KNX Falcon SDK (*requires a KNX SDK license*)
+* [VL.Messaging.RabbitMQ](https://www.nuget.org/packages/VL.Messaging.RabbitMQ) - Publish and consume RabbitMQ messages
 * [VL.PJLink](https://github.com/sebllll/VL.PJLink) - Nodes to connect and control projectors via the PJLink protocol
 * [VL.sACN](https://github.com/cnisidis/VL.sACN) - Support for the sACN (E1.31) protocol for streaming DMX
 * [VL.TUIO](https://github.com/InteractiveScapeGmbH/VL.TUIO) - Alternative TUIO library based on TUIO.Net
@@ -245,6 +253,7 @@ Feel free to contribute to this list!
 * [VL.Rhino.3dm](https://github.com/wolfmoritzcramer/VL.Rhino.3dm) - A plugin to simplify the process of importing Rhinoceros 3D files
 * [VL.SRT](https://github.com/sebllll/VL.SRT) - Nodes to deal with subtitles
 * [VL.OpenEXR](https://github.com/torinos-yt/VL.OpenEXR) - A simple OpenEXR and .hdr image format loader
+* [VL.Xlsx](https://github.com/antokhio/VL.Xlsx) - Read Excel .xlsx files
 
 #### Databases
 * [VL.InfluxDB](https://github.com/sebescudie/VL.InfluxDB) - Nodes that allow to connect and write to an InfluxDB database
@@ -308,6 +317,7 @@ Feel free to contribute to this list!
 * [VL.PRC](https://www.nuget.org/packages/VL.PRC) - Parametric Robot Control (PRC) for industrial robots such as KUKA
 
 #### Other Devices
+* [VL.AxiDraw](https://github.com/PervasiveUrbanism/VL.AxiDraw) - Control AxiDraw and compatible pen plotters
 * [VL.Devices.DeckLink](https://github.com/vvvv/VL.Devices.DeckLink) - A package for using DeckLink capture cards by Blackmagic Design
 * [VL.M8Display](https://github.com/gamingrobot/VL.M8Display) - A library for Dirtywave M8 Remote Displays
 
@@ -315,6 +325,7 @@ Feel free to contribute to this list!
 
 #### Interop
 * [VL.IO.Pipes](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.IO.Pipes) - Exchange data with other processes via named pipes
+* [VL.Nvidia.CUDA](https://www.nuget.org/packages/VL.Nvidia.CUDA) - NVIDIA CUDA integration for GPU computing
 * [VL.PythonNET](https://forum.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596) - Python interpreter for vvvv and base for many AI tools and workflows
 * [VL.SharedMemory](https://github.com/cnisidis/VL.SharedMemory) - Exchange data with other processes via shared memory
 
