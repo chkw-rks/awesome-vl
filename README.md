@@ -218,7 +218,6 @@ Feel free to contribute to this list!
 * [VL.Devices.SpaceMouse](https://github.com/vvvv/VL.Devices.SpaceMouse) - A package for using the SpaceMouse by 3dConnexion
 * [VL.Devices.SpaceMouseHID](https://github.com/bj-rn/VL.Devices.SpaceMouseHID) - Use 3DConnexion SpaceMice in via HID instead of their driver
 * [VL.Devices.StreamDeck](https://github.com/mhusinsky/VL.Devices.StreamDeck) - A package for using Elgato StreamDeck button displays
-* [VL.Devices.TheEyeTribe](https://github.com/vvvv/VL.Devices.TheEyeTribe) - Set of nodes to use the eye tracker by TheEyeTribe
 * [VL.Devices.WinTab](https://github.com/vvvv/VL.Devices.WinTab) - A set of VL nodes for using WinTab devices
 * [VL.GameController](https://github.com/heavy-d/VL.GameController/) - A library to support SDL GameControllers
 * [VL.IO.MouseKeyGlobal](https://github.com/bj-rn/VL.IO.MouseKeyGlobal) - Global mouse and keyboard hook
