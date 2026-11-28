@@ -190,8 +190,8 @@ Feel free to contribute to this list!
 * [VL.TUIO.HDE](https://github.com/vvvv/VL.TUIO.HDE) - TUIO simulator and monitor
 
 #### HTTP & Web Services
-* [VL.IO.HTTP.WebServer](https://github.com/vvvv/VL.IO.HTTP.WebServer) - Set of nodes to run a webserver
 * [VL.IO.Net.Email](https://github.com/ravazquez/VL.IO.Net.Email) - Nodes to do basic email tasks
+* [VL.IO.WebServer](https://github.com/vvvv/VL.IO.WebServer) - Set of nodes to run a webserver
 * [VL.OpenWeather](https://github.com/sebescudie/VL.OpenWeather) - Wrapper for some APIs from OpenWeather
 * [VL.Postman](https://github.com/sebescudie/VL.Postman) - Plugin to turn Postman collection exports into ready to use nodes
 * [VL.SimpleHTTP](https://github.com/sebescudie/VL.SimpleHTTP) - A super-simple set of nodes to perform basic HTTP queries
