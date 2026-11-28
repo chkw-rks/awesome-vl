@@ -70,6 +70,8 @@ Feel free to contribute to this list!
 ### Rendering
 * [VL.CEF](https://github.com/vvvv/VL.CEF) - Set of nodes to render websites in Skia and Stride
 * [VL.Fuse](https://github.com/TheFuseLab/VL.Fuse) - An open-source library for visually programming on the GPU
+* [VL.Nvidia.PathTracing](https://www.nuget.org/packages/VL.Nvidia.PathTracing) - Real-time path tracing for Stride via DX12, with NRD denoising, ReSTIR sampling and DLSS
+* [VL.Polynesia](https://www.nuget.org/packages/VL.Polynesia) - Polynesia rendering and Tide particle simulation nodes
 * [VL.Rive](https://github.com/vvvv/VL.Rive) - Rive runtime for playing interactive vector animations
 * [VL.Skia](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Skia) - The main 2D rendering engine
 * [VL.Skia3d](https://github.com/vvvv/VL.Skia3d) - A simple 3D addon for VL.Skia
