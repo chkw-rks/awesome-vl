@@ -233,10 +233,10 @@ Feel free to contribute to this list!
 * [VL.Devices.IDS](https://github.com/vvvv/VL.Devices.IDS) - Support for uEye and uEye+ industrial cameras by IDS Imaging
 * [VL.Devices.Kinect](https://github.com/vvvv/VL.Devices.Kinect) - A package for using Kinect and Kinect XBOX 360 by Microsoft
 * [VL.Devices.Kinect2](https://github.com/vvvv/VL.Devices.Kinect2) - A package for using Kinect2 depth cameras by Microsoft
-* [VL.Devices.LeapOrion](https://github.com/vvvv/VL.Devices.LeapOrion) - A package for using the Motion Controller by Ultraleap, using the Orion SDK
 * [VL.Devices.NuiTrack](https://github.com/vvvv/VL.Devices.NuiTrack) - A package for using the Nuitrack depth camera API
 * [VL.Devices.RealSense](https://github.com/vvvv/VL.Devices.RealSense) - A package for using RealSense depth cameras by Intel
 * [VL.Devices.TheImagingSource](https://github.com/vvvv/VL.Devices.TheImagingSource) - Support for using industrial cameras by The Imaging Source
+* [VL.Devices.Ultraleap](https://github.com/vvvv/VL.Devices.Ultraleap) - A package for using Motion Controllers by Ultraleap
 * [VL.Devices.uEye](https://github.com/schnellebuntebilder/VL.Devices.uEye) - VL nodes for using uEye cameras by IDS-Imaging
 * [VL.Devices.ZED](https://github.com/vvvv/VL.Devices.ZED) - A package for using ZED depth cameras by Stereolabs
 * [VL.PTZ](https://github.com/lasalillo/VL.PTZ) - Set of nodes to work with PTZ cameras
