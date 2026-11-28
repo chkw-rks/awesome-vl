@@ -129,6 +129,7 @@ Feel free to contribute to this list!
 * [VL.AutomataUI](https://github.com/wirmachenbunt/AutomataUI.NET) - A finite statemachine editor for .NET
 * [VL.Interpolator](https://github.com/lasalillo/VL.Interpolator) - Powerful binary search set of nodes to interpolate any kind of type
 * [VL.Interpolator.Addons](https://github.com/lasalillo/VL.Interpolator.Addons) - Timeliner & addons around VL.Interpolator 
+* [VL.Interpole](https://github.com/wirmachenbunt/VL.interpole) - Timeline and sequencer editor with keyframes, markers, loop regions and an audio mixer
 * [VL.Kairos](https://github.com/vvvv/vvvv.Kairos) - A complete framework for data control and composition
 
 ### User Interfaces
@@ -150,8 +151,12 @@ Feel free to contribute to this list!
 
 ### Audio
 * [VL.Audio](https://github.com/vvvv/VL.Audio) - Record, play, filter, synthesize and analyse sound
+* [VL.Audio.Analysis](https://github.com/lasalillo/VL.Audio.Analysis) - Multichannel audio analysis with FFT, beat detection and auto gain, plus a monitoring UI
+* [VL.Audio.BeatNet](https://www.nuget.org/packages/VL.Audio.BeatNet) - Real-time beat and downbeat tracking, a C# port of BeatNet
+* [VL.Audio.BTrack](https://www.nuget.org/packages/VL.Audio.BTrack) - Real-time beat tracking, a C# port of BTrack (*GPL-3.0*)
 * [VL.Audio.GPL](https://github.com/vvvv/VL.Audio.GPL) - GPL licensed extensions to VL.Audio
 * [VL.Audio.LTC](https://github.com/bj-rn/VL.Audio.LTC) - Nodes to encode and decode Linear (or Longitudinal) Timecode (LTC) in VL.Audio
+* [VL.Audio.VST](https://github.com/vvvv/VL.Audio.VST) - VST3 audio plugin support
 * [VL.GameAudioPlayer](https://github.com/TobyKLight/VL.GameAudioPlayer) - High level command based audio player
 * [VL.SCSynth](https://github.com/cnisidis/VL.SCSynth) - SuperCollider Server Library for VL
 
@@ -201,11 +206,14 @@ Feel free to contribute to this list!
 * [VL.IO.NetMQ](https://github.com/vvvv/VL.IO.NetMQ) - Set of nodes to work with NetMQ aka ZeroMQ
 * [VL.IO.OSC](https://github.com/vvvv/VL.IO.OSC) - Provides support for the OSC protocol
 * [VL.IO.OSCQuery](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.IO.OSCQuery) - Allows to expose parameters via the OSCQuery protocol
+* [VL.IO.Raft](https://github.com/bj-rn/VL.IO.Raft) - Distributed leader election across machines using the Raft consensus algorithm
 * [VL.IO.RCP](https://github.com/rabbitControl/VL.IO.RCP) - Set of nodes to use RCP
 * [VL.IO.TCP](https://github.com/vvvv/VL.IO.TCP) - Set of nodes to use TCP
 * [VL.IO.TUIO](https://github.com/vvvv/VL.IO.TUIO) - Provides support for the TUIO protocol
 * [VL.IO.WebSocket](https://github.com/vvvv/VL.IO.WebSocket) - Set of nodes to use websocket client and server
+* [VL.KNX](https://www.nuget.org/packages/VL.KNX) - Support for the KNX building automation protocol, based on the official KNX Falcon SDK (*requires a KNX SDK license*)
 * [VL.PJLink](https://github.com/sebllll/VL.PJLink) - Nodes to connect and control projectors via the PJLink protocol
+* [VL.sACN](https://github.com/cnisidis/VL.sACN) - Support for the sACN (E1.31) protocol for streaming DMX
 * [VL.TUIO](https://github.com/InteractiveScapeGmbH/VL.TUIO) - Alternative TUIO library based on TUIO.Net
 * [VL.TUIO.HDE](https://github.com/vvvv/VL.TUIO.HDE) - TUIO simulator and monitor
 
@@ -230,6 +238,7 @@ Feel free to contribute to this list!
 
 #### Databases
 * [VL.InfluxDB](https://github.com/sebescudie/VL.InfluxDB) - Nodes that allow to connect and write to an InfluxDB database
+* [VL.IO.InfluxDB](https://github.com/phlegma/VL.IO.InfluxDB) - Client for InfluxDB 3, based on the official .NET client
 * [VL.IO.Redis](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.IO.Redis) - A Redis client for accessing Redis databases
 
 ### Devices
