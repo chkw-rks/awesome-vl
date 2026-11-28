@@ -147,11 +147,15 @@ Feel free to contribute to this list!
 * [VL.Orpheus](https://github.com/cnisidis/VL.Orpheus) - Collection of tools for music theory and music concepts
 
 ### Computer Vision
-* [VL.Augmenta](https://github.com/vvvv/VL.Augmenta) - Support for Augmenta tracking technology
 * [VL.DlibDotNet](https://github.com/m-box-de/VL.DlibDotNet) - Some parts of DlibDotNet library ported to VL
-* [VL.Espace](https://github.com/mhusinsky/VL.Espace) - A VL toolkit for spatial applications 
 * [VL.MediaPipe](https://github.com/vvvv/VL.MediaPipe) - Camera tracking, image segmentation and object detection from a video stream
 * [VL.OpenCV](https://github.com/vvvv/VL.OpenCV) - A VL wrapper for OpenCVSharp
+
+### Tracking & Motion Capture
+* [VL.Augmenta](https://github.com/vvvv/VL.Augmenta) - Support for Augmenta tracking technology
+* [VL.BlueIOT](https://github.com/vvvv/VL.BlueIOT) - Support for the BlueIOT open API
+* [VL.Espace](https://github.com/mhusinsky/VL.Espace) - A VL toolkit for spatial applications 
+* [VL.IO.SPNet](https://github.com/vvvv/VL.IO.SPNet) - Receive data via the SPNet protocol
 
 ### Projection Mapping
 * [VL.BadMapper](https://github.com/vvvv/VL.BadMapper) - Collection of tools for convenient manual blending (softedge) and warping (homography, bezier)
@@ -163,7 +167,6 @@ Feel free to contribute to this list!
 ### IO
 
 #### Protocols
-* [VL.BlueIOT](https://github.com/vvvv/VL.BlueIOT) - Support for the BlueIOT open API
 * [VL.IO.AbletonLink](https://github.com/SpaceMusicZH/VL.IO.AbletonLink) - Wrapper for Ableton Link
 * [VL.IO.ArtNet](https://github.com/vvvv/VL.IO.ArtNet) - Support for sending and receiving Art-Net
 * [VL.IO.M2MQTT](https://github.com/vvvv/VL.IO.M2MQTT) - An MQTT client for accessing an MQTT broker
@@ -175,7 +178,6 @@ Feel free to contribute to this list!
 * [VL.IO.OSC](https://github.com/vvvv/VL.IO.OSC) - Provides support for the OSC protocol
 * [VL.IO.OSCQuery](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.IO.OSCQuery) - Allows to expose parameters via the OSCQuery protocol
 * [VL.IO.RCP](https://github.com/rabbitControl/VL.IO.RCP) - Set of nodes to use RCP
-* [VL.IO.SPNet](https://github.com/vvvv/VL.IO.SPNet) - Receive data via the SPNet protocol
 * [VL.IO.TCP](https://github.com/vvvv/VL.IO.TCP) - Set of nodes to use TCP
 * [VL.IO.TUIO](https://github.com/vvvv/VL.IO.TUIO) - Provides support for the TUIO protocol
 * [VL.IO.WebSocket](https://github.com/vvvv/VL.IO.WebSocket) - Set of nodes to use websocket client and server
@@ -206,8 +208,6 @@ Feel free to contribute to this list!
 ### Devices
 
 #### Input
-* [VL.Devices.RPLidar](https://github.com/vvvv/VL.Devices.RPLidar) - Support for the Slamtec RPLidar A-Series
-* [VL.Devices.SICK](https://github.com/sebescudie/VL.Devices.SICK) - A plugin to interact with SICK lidar scanners
 * [VL.Devices.SpaceMouse](https://github.com/vvvv/VL.Devices.SpaceMouse) - A package for using the SpaceMouse by 3dConnexion
 * [VL.Devices.SpaceMouseHID](https://github.com/bj-rn/VL.Devices.SpaceMouseHID) - Use 3DConnexion SpaceMice in via HID instead of their driver
 * [VL.Devices.StreamDeck](https://github.com/mhusinsky/VL.Devices.StreamDeck) - A package for using Elgato StreamDeck button displays
@@ -217,11 +217,6 @@ Feel free to contribute to this list!
 * [VL.IO.MouseKeyGlobal](https://github.com/bj-rn/VL.IO.MouseKeyGlobal) - Global mouse and keyboard hook
 * [VL.IO.OpenVR](https://github.com/bj-rn/VL.IO.OpenVR) - Wrapper for Valve's OpenVR that enables the use of Vive trackers without a HMD
 * [VL.IO.Xbox360Controller](https://github.com/domjancik/VL.IO.Xbox360Controller) - Nodes for the Xbox 360 Controller
-
-#### Output
-* [VL.Devices.ENTTEC](https://github.com/vvvv/VL.Devices.ENTTEC) - Support for ENTTEC DMX devices
-* [VL.ILDA](https://github.com/lasalillo/VL.ILDA) - ILDA laser control
-* [VL.M8Display](https://github.com/gamingrobot/VL.M8Display) - A library for Dirtywave M8 Remote Displays
 
 #### Cameras
 * [VL.Devices.Astra](https://github.com/vvvv/VL.Devices.Astra) - A package for using Astra depth cameras by Orbbec
@@ -239,15 +234,26 @@ Feel free to contribute to this list!
 * [VL.Devices.ZED](https://github.com/vvvv/VL.Devices.ZED) - A package for using ZED depth cameras by Stereolabs
 * [VL.PTZ](https://github.com/lasalillo/VL.PTZ) - Set of nodes to work with PTZ cameras
 
+#### Lidar
+* [VL.Devices.RPLidar](https://github.com/vvvv/VL.Devices.RPLidar) - Support for the Slamtec RPLidar A-Series
+* [VL.Devices.SICK](https://github.com/sebescudie/VL.Devices.SICK) - A plugin to interact with SICK lidar scanners
+
+#### Lighting & Lasers
+* [VL.Devices.ENTTEC](https://github.com/vvvv/VL.Devices.ENTTEC) - Support for ENTTEC DMX devices
+* [VL.ILDA](https://github.com/lasalillo/VL.ILDA) - ILDA laser control
+
 #### Physical Computing
 * [VL.IO.Firmata](https://github.com/vvvv/VL.IO.Firmata) - Provides support for the Firmata protocol
 * [VL.Devices.Phidgets](https://github.com/phlegma/VL.Devices.Phidgets/) - Integration for Phidgets
 * [VL.IO.NFC](https://github.com/vvvv/VL.IO.NFC) - Near Field Communication
 
-#### Other Devices
+#### Robotics
 * [VL.Bunraku](https://github.com/baxtan/VL.Bunraku) -  Realtime visualisation, simulation and control of industrial robots 
-* [VL.Devices.DeckLink](https://github.com/vvvv/VL.Devices.DeckLink) - A package for using DeckLink capture cards by Blackmagic Design
 * [VL.Devices.Robotiq](https://github.com/phlegma/VL.Devices.Robotiq) - Nodes to control a Robotiq 3-Finger Adaptive Robot Gripper
+
+#### Other Devices
+* [VL.Devices.DeckLink](https://github.com/vvvv/VL.Devices.DeckLink) - A package for using DeckLink capture cards by Blackmagic Design
+* [VL.M8Display](https://github.com/gamingrobot/VL.M8Display) - A library for Dirtywave M8 Remote Displays
 
 ### Development & Interop
 
