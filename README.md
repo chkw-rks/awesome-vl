@@ -81,6 +81,7 @@ Feel free to contribute to this list!
 * [VL.CEF](https://github.com/vvvv/VL.CEF) - Chromium web engine, renders websites into Skia and Stride
 * [VL.Rive](https://github.com/vvvv/VL.Rive) - Rive runtime and renderer for interactive vector animations
 * [VL.Polynesia](https://www.nuget.org/packages/VL.Polynesia) - Real-time rendering engine with path tracing, physics and particle simulation
+* [VL.Qt](https://github.com/sebllll/VL.Qt) - Qt Quick for 2D motion graphics, typography, layout and interactive UI, in its own window or rendered into Stride
 
 #### Skia
 * [VL.RichTextKit](https://github.com/sebllll/VL.RichTextKit) - Rich text layout and rendering
@@ -93,11 +94,19 @@ Feel free to contribute to this list!
 * [VL.Dope](https://github.com/digitalwannabe/VL.Dope) - Deform objects by points and edges
 * [VL.Fresnel](https://github.com/artrevinho/VL.Fresnel) - Fresnel shader
 * [VL.Nvidia.PathTracing](https://www.nuget.org/packages/VL.Nvidia.PathTracing) - Real-time path tracing via DX12, with NRD denoising, ReSTIR sampling and DLSS
+* [VL.Nvidia.Streamline](https://www.nuget.org/packages/VL.Nvidia.Streamline) - NVIDIA Streamline integration for DLSS, NIS and DeepDVC
+* [VL.OCIO](https://github.com/tebjan/VL.OCIO) - OpenColorIO color management with ACES 2.0, HDR grading and tonemapping
 * [VL.Radiosity](https://github.com/michael-burk/VL.Radiosity) - 2D radiosity shader
 * [VL.ShadowCatcher](https://github.com/torinos-yt/VL.ShadowCatcher) - Material that renders only the shadows cast onto it
+* [VL.Stride.BepuPhysics](https://github.com/bj-rn/VL.Stride.BepuPhysics) - BepuPhysics rigid body physics, integrated with the Stride entity system
 * [VL.Stride.BezierPatch](https://github.com/antokhio/VL.Stride.BezierPatch) - Create bezier surfaces
+* [VL.Stride.DX12Bridge](https://www.nuget.org/packages/VL.Stride.DX12Bridge) - DX11↔DX12 bridge for Stride, enabling mesh shaders, ray tracing, async compute and DLSS
+* [VL.Stride.glTF](https://github.com/bj-rn/VL.Stride.glTF) - Load glTF 2.0 models
+* [VL.Stride.SDFToMesh](https://github.com/tebjan/VL.Stride.SDFToMesh) - Convert SDF functions into meshes on the GPU
 * [VL.Stride.Text3d](https://github.com/bj-rn/VL.Stride.Text3d) - Render extruded 3D text
 * [VL.Stride.TextureFX](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Stride.TextureFX) - Texture sources, filters and mixers
+* [VL.Stride.Voxels](https://github.com/antokhio/VL.Stride.Voxels) - Voxel rendering and compositing, based on Stride.Voxels
+* [VL.Voxelizer](https://github.com/vultraklej/VL.Voxelizer) - GPU mesh voxelization
 
 #### Fuse
 * [VL.Fuse](https://github.com/TheFuseLab/VL.Fuse) - An open-source library for visually programming on the GPU
@@ -107,8 +116,12 @@ Feel free to contribute to this list!
 
 ### Video
 * [VL.Video](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Video) - Video capture and playback
+* [VL.FFmpeg](https://github.com/berkut0/VL.FFmpeg) - Video player for Skia and Stride, powered by FFmpeg
 * [VL.HapPlayer](https://www.nuget.org/packages/VL.HapPlayer) - HAP GPU video playback (*requires a license*)
 * [VL.IO.NDI](https://github.com/vvvv/VL.IO.NDI) - Provides support for NDI®
+* [VL.Video.VirtualCamera](https://github.com/bj-rn/VL.Video.VirtualCamera) - Share Stride textures or Skia images as a Windows 11 virtual webcam
+
+#### Recording
 * [VL.LoopTool](https://github.com/vjgegenlicht/VL.LoopTool) - A small toolset to create video loops and record them
 * [VL.ScreenRecorder](https://github.com/vvvv/VL.ScreenRecorder) - A simple screen recorder
 
