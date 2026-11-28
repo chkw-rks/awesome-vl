@@ -280,7 +280,6 @@ Feel free to contribute to this list!
 #### Generative AI & LLMs
 * [VL.Ollama](https://github.com/schnellebuntebilder/VL.Ollama) - VL Wrapper for OllamaSharp
 * [VL.OpenAI](https://github.com/schnellebuntebilder/VL.OpenAI) - Nodes for the OpenAI API
-* [VL.RunwayML](https://github.com/vvvv/VL.RunwayML) - Use RunwayML models as nodes in VL
 
 #### Classic & Interactive ML
 * [VL.2D.DollarQ](https://github.com/vvvv/VL.2D.DollarQ) - Gesture recognition library
