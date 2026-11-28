@@ -170,8 +170,14 @@ Feel free to contribute to this list!
 ### Tracking & Motion Capture
 * [VL.Augmenta](https://github.com/vvvv/VL.Augmenta) - Support for Augmenta tracking technology
 * [VL.BlueIOT](https://github.com/vvvv/VL.BlueIOT) - Real-time indoor positioning with BlueIOT tags via their open API
+* [VL.Captury](https://github.com/vvvv/VL.Captury) - Markerless skeleton and AR tag tracking by Captury
+* [VL.DollarsMoCap](https://github.com/vvvv/VL.DollarsMoCap) - Skeleton, finger and face tracking by Dollars MoCap, works with a simple webcam
 * [VL.Espace](https://github.com/mhusinsky/VL.Espace) - Stream depth camera images and skeleton data between machines
+* [VL.IO.OptiTrack](https://github.com/vvvv/VL.IO.OptiTrack) - Marker, rigid body and skeleton tracking by OptiTrack via the NatNet SDK
+* [VL.IO.PosiStageNet](https://github.com/vvvv/VL.IO.PosiStageNet) - Send and receive tracker positions via the PosiStageNet protocol
 * [VL.IO.SPNet](https://github.com/vvvv/VL.IO.SPNet) - Receive tracking data from Stage Precision via the SPNet protocol
+* [VL.MOVIN](https://github.com/vvvv/VL.MOVIN) - Markerless motion capture by MOVIN
+* [VL.Skeleton](https://github.com/vvvv/VL.Skeleton) - Nodes for building and animating skeletons
 
 ### Projection Mapping
 * [VL.BadMapper](https://github.com/vvvv/VL.BadMapper) - Collection of tools for convenient manual blending (softedge) and warping (homography, bezier)
@@ -229,6 +235,7 @@ Feel free to contribute to this list!
 ### Devices
 
 #### Input
+* [VL.Devices.GearVR](https://github.com/murxylink/VL.Devices.GearVR) - Bluetooth input for up to eight Samsung Gear VR controllers
 * [VL.Devices.SpaceMouse](https://github.com/vvvv/VL.Devices.SpaceMouse) - A package for using the SpaceMouse by 3dConnexion
 * [VL.Devices.SpaceMouseHID](https://github.com/bj-rn/VL.Devices.SpaceMouseHID) - Use 3DConnexion SpaceMice in via HID instead of their driver
 * [VL.Devices.StreamDeck](https://github.com/mhusinsky/VL.Devices.StreamDeck) - A package for using Elgato StreamDeck button displays
@@ -237,16 +244,20 @@ Feel free to contribute to this list!
 * [VL.IO.MouseKeyGlobal](https://github.com/bj-rn/VL.IO.MouseKeyGlobal) - Global mouse and keyboard hook
 * [VL.IO.OpenVR](https://github.com/bj-rn/VL.IO.OpenVR) - Wrapper for Valve's OpenVR that enables the use of Vive trackers without a HMD
 * [VL.IO.Xbox360Controller](https://github.com/domjancik/VL.IO.Xbox360Controller) - Nodes for the Xbox 360 Controller
+* [VL.Mcro.Devices.SpaceMouse](https://github.com/microdee/VL.Mcro.Devices.SpaceMouse) - Native implementation for reading 3DConnexion SpaceMice directly via HID
 
 #### Cameras
 * [VL.Devices.Astra](https://github.com/vvvv/VL.Devices.Astra) - A package for using Astra depth cameras by Orbbec
+* [VL.Devices.Axis](https://github.com/vvvv/VL.Devices.Axis) - Support for network cameras by Axis
 * [VL.Devices.AzureKinect](https://github.com/vvvv/VL.Devices.AzureKinect) - A package for using Azure Kinect depth cameras by Microsoft
 * [VL.Devices.AzureKinect.Body](https://github.com/vvvv/VL.Devices.AzureKinect.Body) - A package for using Azure Kinect body tracking
+* [VL.Devices.AzureKinect.Femto](https://www.nuget.org/packages/VL.Devices.AzureKinect.Femto) - Orbbec Femto Bolt and Mega depth cameras via the Azure Kinect API
 * [VL.Devices.DigiCamControl](https://github.com/vvvv/VL.Devices.DigiCamControl) - A package for remote controlling DSLR cameras
 * [VL.Devices.IDS](https://github.com/vvvv/VL.Devices.IDS) - Support for uEye and uEye+ industrial cameras by IDS Imaging
 * [VL.Devices.Kinect](https://github.com/vvvv/VL.Devices.Kinect) - A package for using Kinect and Kinect XBOX 360 by Microsoft
 * [VL.Devices.Kinect2](https://github.com/vvvv/VL.Devices.Kinect2) - A package for using Kinect2 depth cameras by Microsoft
 * [VL.Devices.NuiTrack](https://github.com/vvvv/VL.Devices.NuiTrack) - A package for using the Nuitrack depth camera API
+* [VL.Devices.Orbbec](https://github.com/vvvv/VL.Devices.Orbbec) - A package for using depth cameras by Orbbec, based on Orbbec SDK v2
 * [VL.Devices.RealSense](https://github.com/vvvv/VL.Devices.RealSense) - A package for using RealSense depth cameras by Intel
 * [VL.Devices.TheImagingSource](https://github.com/vvvv/VL.Devices.TheImagingSource) - Support for using industrial cameras by The Imaging Source
 * [VL.Devices.Ultraleap](https://github.com/vvvv/VL.Devices.Ultraleap) - A package for using Motion Controllers by Ultraleap
@@ -255,11 +266,16 @@ Feel free to contribute to this list!
 * [VL.PTZ](https://github.com/lasalillo/VL.PTZ) - Set of nodes to work with PTZ cameras
 
 #### Lidar
+* [VL.Devices.LS2Lidar](https://github.com/antokhio/VL.Devices.LS2Lidar) - Support for SDKELI LS2027 and LS1207DE lidars
 * [VL.Devices.RPLidar](https://github.com/vvvv/VL.Devices.RPLidar) - Support for the Slamtec RPLidar A-Series
 * [VL.Devices.SICK](https://github.com/sebescudie/VL.Devices.SICK) - A plugin to interact with SICK lidar scanners
+* [VL.SCIP](https://github.com/cnisidis/VL.SCIP) - Support for Hokuyo lidars via the SCIP protocol
 
 #### Lighting & Lasers
 * [VL.Devices.ENTTEC](https://github.com/vvvv/VL.Devices.ENTTEC) - Support for ENTTEC DMX devices
+* [VL.Devices.Helios](https://github.com/vvvv/VL.Devices.Helios) - Support for Helios laser DACs and any laser supporting IDN
+* [VL.Devices.LaserCube](https://github.com/berkut0/VL.Devices.LaserCube) - Control the Wicked Lasers LaserCube via Ethernet or WiFi
+* [VL.Devices.Moncha](https://github.com/vvvv/VL.Devices.Moncha) - Support for the Moncha laser DAC
 * [VL.ILDA](https://github.com/lasalillo/VL.ILDA) - ILDA laser control
 
 #### Physical Computing
@@ -270,6 +286,7 @@ Feel free to contribute to this list!
 #### Robotics
 * [VL.Bunraku](https://github.com/baxtan/VL.Bunraku) -  Realtime visualisation, simulation and control of industrial robots 
 * [VL.Devices.Robotiq](https://github.com/phlegma/VL.Devices.Robotiq) - Nodes to control a Robotiq 3-Finger Adaptive Robot Gripper
+* [VL.PRC](https://www.nuget.org/packages/VL.PRC) - Parametric Robot Control (PRC) for industrial robots such as KUKA
 
 #### Other Devices
 * [VL.Devices.DeckLink](https://github.com/vvvv/VL.Devices.DeckLink) - A package for using DeckLink capture cards by Blackmagic Design
