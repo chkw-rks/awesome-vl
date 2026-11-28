@@ -105,16 +105,18 @@ Feel free to contribute to this list!
 * [VL.Fuse.DomainExtensions](https://github.com/torinos-yt/VL.Fuse.DomainExtensions) - Additional SDF domain operations and mesh SDF baking
 * [VL.Fuse.Mixbox](https://github.com/TheFuseLab/VL.Fuse.Mixbox) - Pigment-based color mixing with Mixbox
 
-#### Video
+### Video
 * [VL.Video](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.Video) - Video capture and playback
 * [VL.HapPlayer](https://www.nuget.org/packages/VL.HapPlayer) - HAP GPU video playback (*requires a license*)
+* [VL.IO.NDI](https://github.com/vvvv/VL.IO.NDI) - Provides support for NDI®
+* [VL.LoopTool](https://github.com/vjgegenlicht/VL.LoopTool) - A small toolset to create video loops and record them
+* [VL.ScreenRecorder](https://github.com/vvvv/VL.ScreenRecorder) - A simple screen recorder
 
 ### Control
 * [VL.AutomataUI](https://github.com/wirmachenbunt/AutomataUI.NET) - A finite statemachine editor for .NET
 * [VL.Interpolator](https://github.com/lasalillo/VL.Interpolator) - Powerful binary search set of nodes to interpolate any kind of type
 * [VL.Interpolator.Addons](https://github.com/lasalillo/VL.Interpolator.Addons) - Timeliner & addons around VL.Interpolator 
 * [VL.Kairos](https://github.com/vvvv/vvvv.Kairos) - A complete framework for data control and composition
-* [VL.LoopTool](https://github.com/vjgegenlicht/VL.LoopTool) - A small toolset to create video loops and record them
 
 ### User Interfaces
 * [VL.Avalonia](https://github.com/bj-rn/VL.Avalonia) - Cross-platform .NET UI framework
@@ -176,7 +178,6 @@ Feel free to contribute to this list!
 * [VL.IO.Midi](https://github.com/vvvv/VL.IO.Midi) - Midi nodes and tools
 * [VL.IO.mDNS](https://github.com/mhusinsky/VL.IO.mDNS) - Multicast DNS (mDNS) nodes for VL
 * [VL.IO.MQTTnet](https://github.com/mhusinsky/VL.IO.MQTTnet) - MQTT nodes, based on MQTTnet
-* [VL.IO.NDI](https://github.com/vvvv/VL.IO.NDI) - Provides support for NDI®
 * [VL.IO.NetMQ](https://github.com/vvvv/VL.IO.NetMQ) - Set of nodes to work with NetMQ aka ZeroMQ
 * [VL.IO.OSC](https://github.com/vvvv/VL.IO.OSC) - Provides support for the OSC protocol
 * [VL.IO.OSCQuery](https://github.com/vvvv/VL.StandardLibs/tree/main/VL.IO.OSCQuery) - Allows to expose parameters via the OSCQuery protocol
@@ -291,7 +292,6 @@ Feel free to contribute to this list!
 * [VL.CredentialManager](https://github.com/bj-rn/VL.CredentialManager) - Manage credentials in VL using Windows Credential Manager
 * [VL.GlassWindow](https://github.com/torinos-yt/VL.GlassWindow) - Makes the background of the rendering windows transparent
 * [VL.HardwareMonitor](https://github.com/vvvv/VL.HardwareMonitor) - Nodes to retrieve various metrics from your computer hardware
-* [VL.ScreenRecorder](https://github.com/vvvv/VL.ScreenRecorder) - A simple screen recorder
 * [VL.WinFormsUtils](https://github.com/domjancik/VL.WinFormsUtils) - Nodes to expose useful functions of the Windows Forms API 
 
 ### Misc
