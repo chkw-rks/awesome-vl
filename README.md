@@ -193,6 +193,11 @@ Feel free to contribute to this list!
 
 ### Maps & GIS
 * [VL.Here](https://github.com/sebescudie/VL.Here) - A set of nodes to perform geocoding stuff in the VL programming language
+* [VL.Mapsui](https://github.com/rednotfound/VL.Mapsui) - Maps from OpenStreetMap or any tile service, with your own geometry and features on top
+* [VL.NetTopologySuite](https://github.com/rednotfound/VL.NetTopologySuite) - Make, measure, combine and test points, lines and polygons; read and write WKT and WKB
+* [VL.NetTopologySuite.GeoJSON](https://github.com/rednotfound/VL.NetTopologySuite.GeoJSON) - Read and write GeoJSON as NetTopologySuite features
+* [VL.OpenStreetMap](https://github.com/rednotfound/VL.OpenStreetMap) - Buildings, roads and places from OpenStreetMap, via Overpass or a downloaded file
+* [VL.PROJ](https://github.com/rednotfound/VL.PROJ) - Transform geometry between coordinate systems, with PROJ and its EPSG database
 
 ### IO
 
