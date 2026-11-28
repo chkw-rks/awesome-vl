@@ -88,11 +88,11 @@ Feel free to contribute to this list!
 * [VL.Polynesia](https://www.nuget.org/packages/VL.Polynesia) - Real-time rendering engine with path tracing, physics and particle simulation
 * [VL.Qt](https://github.com/sebllll/VL.Qt) - Qt Quick for 2D motion graphics, typography, layout and interactive UI, in its own window or rendered into Stride
 
-#### Skia
+#### VL.Skia
 * [VL.RichTextKit](https://github.com/sebllll/VL.RichTextKit) - Rich text layout and rendering
 * [VL.Skia3d](https://github.com/vvvv/VL.Skia3d) - Simple 3D rendering in Skia
 
-#### Stride
+#### VL.Stride
 * [VL.3D.Curve](https://github.com/torinos-yt/VL.3D.Curve) - Render 3D curves
 * [VL.BMFont](https://github.com/kopffarben/VL.BMFont) - Bitmap font text rendering using the BMFont format
 * [VL.Boids-GPU](https://github.com/torinos-yt/VL.Boids-GPU) - GPU boids simulation
@@ -114,7 +114,7 @@ Feel free to contribute to this list!
 * [VL.Stride.Voxels](https://github.com/antokhio/VL.Stride.Voxels) - Voxel rendering and compositing, based on Stride.Voxels
 * [VL.Voxelizer](https://github.com/vultraklej/VL.Voxelizer) - GPU mesh voxelization
 
-#### Fuse
+#### VL.Fuse
 * [VL.Fuse](https://github.com/TheFuseLab/VL.Fuse) - An open-source library for visually programming on the GPU
 * [VL.Attractors](https://github.com/juanhurle/VL.Attractors) - Strange attractors based on glChAoS.P
 * [VL.Fuse.DomainExtensions](https://github.com/torinos-yt/VL.Fuse.DomainExtensions) - Additional SDF domain operations and mesh SDF baking
