@@ -3,8 +3,6 @@ A collection of libraries, resources and examples for vvvv and VL. <br />
 Feel free to contribute to this list!
 
 ## Official Channels
-
-### vvvv Group
 * [vvvv.org](https://vvvv.org) - The official website for vvvv
 * [Forum](https://forum.vvvv.org) - The official forum
 * [GitHub](https://github.com/vvvv) - The official GitHub page
@@ -14,8 +12,7 @@ Feel free to contribute to this list!
 * [The Gray Book Repository](https://github.com/vvvv/The-Gray-Book) - The repository for the official documentation
 * [VL-Language](https://github.com/vvvv/VL-Language) - The official repo for the design of the VL programming language
 
-### Community
-* [GammaLauncher](https://github.com/sebescudie/GammaLauncher) - A simple launcher for vvvv gamma.
+## Community
 * [The NODE Institute](https://thenodeinstitute.org/) - Institute for applied creative computation, hosting user meetups, workshops, webinars and online courses for creative coding and media arts.
 * [NODE Forum](https://nodeforum.org/) - A platform for sharing and investigating creative technologies, for artistic research and cultural and political media education.
 * [Stride](stride3d.net/) - The official website of Stride, the open-source game enginge that provides the backend for 3D rendering in vvvv.
@@ -60,6 +57,16 @@ Feel free to contribute to this list!
 * [The Stride Bundle](https://thenodeinstitute.org/product/vvvv-intermediates-summer-2024-stride-bundle/) - 5 intermediate courses focusing on VL.Stride
 * [The Fuse Bundle](https://thenodeinstitute.org/product/vvvv-intermediates-summer-2024-fuse-bundle/) - 8 intermediate courses focusing on VL.Fuse
 * [Game Logic](https://thenodeinstitute.org/courses/ss23-vvvv-game-logic/) - A workshop about creating Flappy Bird in VL
+
+## Templates
+* [New VL Project](https://github.com/threeeeight/newproject-vl) - A template for VL projects, set up for more complex and scalable projects with multiple collaborators.
+* [VL.NewLibrary.Template](https://github.com/vvvv/VL.NewLibrary.Template) - A template for a new VL library
+
+## Tools
+* [GammaLauncher](https://github.com/sebescudie/GammaLauncher) - A simple launcher for vvvv gamma.
+* [Material Editors](https://forum.vvvv.org/t/open-source-material-editor-material-creation-resource-list/19185) - Forum thread about open-source material editors.
+* [MergeVLDocs](https://github.com/vvvv/MergeVLDocs) - A first step towards an easy-to-use visual merge tool
+* [Stride Shader Explorer](https://github.com/tebjan/Stride.ShaderExplorer) - A tool showing the built-in shaders of the Stride game engine and their inheritance hierarchy.
 
 ## Libraries
 
@@ -141,6 +148,7 @@ Feel free to contribute to this list!
 
 ### Computer Vision
 * [VL.Augmenta](https://github.com/vvvv/VL.Augmenta) - Support for Augmenta tracking technology
+* [VL.DlibDotNet](https://github.com/m-box-de/VL.DlibDotNet) - Some parts of DlibDotNet library ported to VL
 * [VL.Espace](https://github.com/mhusinsky/VL.Espace) - A VL toolkit for spatial applications 
 * [VL.MediaPipe](https://github.com/vvvv/VL.MediaPipe) - Camera tracking, image segmentation and object detection from a video stream
 * [VL.OpenCV](https://github.com/vvvv/VL.OpenCV) - A VL wrapper for OpenCVSharp
@@ -241,29 +249,40 @@ Feel free to contribute to this list!
 * [VL.Devices.DeckLink](https://github.com/vvvv/VL.Devices.DeckLink) - A package for using DeckLink capture cards by Blackmagic Design
 * [VL.Devices.Robotiq](https://github.com/phlegma/VL.Devices.Robotiq) - Nodes to control a Robotiq 3-Finger Adaptive Robot Gripper
 
-### Machine Learning
-* [VL.2D.DollarQ](https://github.com/vvvv/VL.2D.DollarQ) - Gesture regognition library
-* [VL.Accord](https://github.com/cnisidis/VL.Accord) - *Description missing*
-* [VL.DlibDotNet](https://github.com/m-box-de/VL.DlibDotNet) - Some parts of DlibDotNet library ported to VL
+### Development & Interop
+
+#### Interop
+* [VL.PythonNET](https://forum.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596) - Python interpreter for vvvv and base for many AI tools and workflows
+* [VL.SharedMemory](https://github.com/cnisidis/VL.SharedMemory) - Shared memory implementation to exchange data
+
+#### Editor Extensions
+* [VL.Bookmarks](https://github.com/sebescudie/VL.Bookmarks) - A bookmark system for vvvv
+* [VL.DebugInfo.HDE](https://github.com/sebescudie/VL.DebugInfo.HDE) - An editor extension that displays relevant debug information
+
+#### Project Utilities
+* [VL.Benchmarks](https://github.com/tebjan/VL.Benchmarks) - A performance testing suite for vvvv
+
+### AI & Machine Learning
+
+#### Generative AI & LLMs
 * [VL.Ollama](https://github.com/schnellebuntebilder/VL.Ollama) - VL Wrapper for OllamaSharp
 * [VL.OpenAI](https://github.com/schnellebuntebilder/VL.OpenAI) - Nodes for the OpenAI API
-* [VL.PythonNET](https://forum.vvvv.org/t/vl-pythonnet-and-ai-worflows-like-streamdiffusion-in-vvvv-gamma/22596) - Python interpreter for vvvv and base for many AI tools and workflows
 * [VL.RunwayML](https://github.com/vvvv/VL.RunwayML) - Use RunwayML models as nodes in VL
+
+#### Classic & Interactive ML
+* [VL.2D.DollarQ](https://github.com/vvvv/VL.2D.DollarQ) - Gesture recognition library
+* [VL.Accord](https://github.com/cnisidis/VL.Accord) - Port of the Accord.NET machine learning framework
+* [VL.DBSCAN](https://github.com/sebescudie/VL.DBSCAN) - A simple implementation of the DBSCAN .NET library
 * [VL.Wekinator](https://github.com/sebescudie/VL.Wekinator) - A library to communicate with Wekinator via OSC
 
-### System & Extensions
-* [VL.Benchmarks](https://github.com/tebjan/VL.Benchmarks) - A performance testing suite for vvvv
-* [VL.Bookmarks](https://github.com/sebescudie/VL.Bookmarks) - A bookmark system for vvvv
+### System
 * [VL.CredentialManager](https://github.com/bj-rn/VL.CredentialManager) - Manage credentials in VL using Windows Credential Manager
-* [VL.DebugInfo.HDE](https://github.com/sebescudie/VL.DebugInfo.HDE) - An editor extension that displays relevant debug information
 * [VL.GlassWindow](https://github.com/torinos-yt/VL.GlassWindow) - Makes the background of the rendering windows transparent
 * [VL.HardwareMonitor](https://github.com/vvvv/VL.HardwareMonitor) - Nodes to retrieve various metrics from your computer hardware
 * [VL.ScreenRecorder](https://github.com/vvvv/VL.ScreenRecorder) - A simple screen recorder
-* [VL.SharedMemory](https://github.com/cnisidis/VL.SharedMemory) - Shared memory implementation to exchange data
 * [VL.WinFormsUtils](https://github.com/domjancik/VL.WinFormsUtils) - Nodes to expose useful functions of the Windows Forms API 
 
 ### Misc
-* [VL.DBSCAN](https://github.com/sebescudie/VL.DBSCAN) - A simple implementation of the DBSCAN .NET library
 * [VL.Here](https://github.com/sebescudie/VL.Here) - A set of nodes to perform geocoding stuff in the VL programming language
 * [VL.OpenWeather](https://github.com/sebescudie/VL.OpenWeather) - Wrapper for some APIs from OpenWeather
 * [VL.Postman](https://github.com/sebescudie/VL.Postman) - Plugin to turn Postman collection exports into ready to use nodes
@@ -272,15 +291,6 @@ Feel free to contribute to this list!
 * [VL.Telegram](https://github.com/sebescudie/VL.Telegram) - Wrapper of the Telegram.Bot lib
 
 ## Other Resources
-
-### Templates
-* [New VL Project](https://github.com/threeeeight/newproject-vl) - A template for VL projects, set up for more complex and scalable projects with multiple collaborators.
-* [VL.NewLibrary.Template](https://github.com/vvvv/VL.NewLibrary.Template) - A template for a new VL library
-
-### Tools
-* [Material Editors](https://forum.vvvv.org/t/open-source-material-editor-material-creation-resource-list/19185) - Forum thread about open-source material editors.
-* [MergeVLDocs](https://github.com/vvvv/MergeVLDocs) - A first step towards an easy-to-use visual merge tool
-* [Stride Shader Explorer](https://github.com/tebjan/Stride.ShaderExplorer) - A tool showing the built-in shaders of the Stride game engine and their inheritance hierarchy.
 
 ### Software made with VL
 * [Remoter](https://github.com/vvvv/Remoter) - GUI over PAExec and robocopy to remote a bunch of PCs at once.
