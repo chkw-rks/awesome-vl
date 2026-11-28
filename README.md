@@ -23,7 +23,7 @@ Feel free to contribute to this list!
 ### Sponsoring Pages
 * [Stride on OpenCollective](https://opencollective.com/stride3d) - Sponsoring page for the Stride game engine.
 * [The Fuse Lab on OpenCollective](https://opencollective.com/the-fuse-lab) - Sponsoring page for the VL.Fuse library.
-* [Kairos Research Lab on OpenCollective](https://opencollective.com/the-fuse-lab) - Sponsoring page for the VL.Kairos library.
+* [Kairos Research Lab on OpenCollective](https://opencollective.com/kairos-research-lab) - Sponsoring page for the VL.Kairos library.
 * [chk on Ko-Fi](https://ko-fi.com/chk) - Sponsoring page for the tutorial nuget VL.TheBigBang.
 
 ## Learning
@@ -105,7 +105,7 @@ Feel free to contribute to this list!
 * [VL.AutomataUI](https://github.com/wirmachenbunt/AutomataUI.NET) - A finite statemachine editor for .NET
 * [VL.Interpolator](https://github.com/lasalillo/VL.Interpolator) - Powerful binary search set of nodes to interpolate any kind of type
 * [VL.Interpolator.Addons](https://github.com/lasalillo/VL.Interpolator.Addons) - Timeliner & addons around VL.Interpolator 
-* [VL.Kairos](https://github.com/KairosResearchLab/Kairos) - A complete framework for data control and composition
+* [VL.Kairos](https://github.com/vvvv/vvvv.Kairos) - A complete framework for data control and composition
 * [VL.LoopTool](https://github.com/vjgegenlicht/VL.LoopTool) - A small toolset to create video loops and record them
 
 ### User Interfaces
